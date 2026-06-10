@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible problem in LaunchForge.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include expected and actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Provide the smallest set of steps that reproduces the issue.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Environment
+      placeholder: Node version, database, operating system
